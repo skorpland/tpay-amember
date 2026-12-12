@@ -29,7 +29,7 @@ In aMember Admin -> **Configuration -> Setup/Configuration -> Tpay**, configure:
 
 Supported Currencies
 --------------------
-- `INR`, `USD`
+- `INR`, `USD` and all major currencies.
 
 Support
 -------
